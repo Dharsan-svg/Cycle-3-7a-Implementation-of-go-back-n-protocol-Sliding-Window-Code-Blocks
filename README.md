@@ -27,11 +27,11 @@ Add: netproto and pthread
 
 💻 Program
 
-#include <stdio.h>
+    #include <stdio.h>
 
-#define window_size 4  // Assume 7 frames of data are to be sent using Go-Back-N ARQ
+    #define window_size 4  // Assume 7 frames of data are to be sent using Go-Back-N ARQ
 
-void main() {
+    void main() {
 
     int i, window_start = 1, ack;
     
@@ -65,9 +65,10 @@ void main() {
     }
 
     printf("\nAll frames sent successfully.\n");
-}
+    }
+
 🖥️ Sample Output
-<img width="1210" height="984" alt="code block 1" src="https://github.com/user-attachments/assets/e8e4b6d8-7bb3-454e-8e02-6349c08a432a" />
+<img width="1917" height="1012" alt="Screenshot 2026-12-10 155918" src="https://github.com/user-attachments/assets/14daf611-7dcd-445e-aff0-7f050382cc45" />
 
 ✅ Result
 
